@@ -43,9 +43,9 @@ Describe 'OutlookPOSH Module' {
             (Get-Module OutlookPOSH).Version.ToString() | Should -Be '1.0.0'
         }
 
-        It 'Exports exactly 81 public functions' {
+        It 'Exports exactly 82 public functions' {
             $exported = (Get-Module OutlookPOSH).ExportedFunctions.Keys
-            $exported.Count | Should -Be 81
+            $exported.Count | Should -Be 82
         }
     }
 
@@ -99,9 +99,10 @@ Describe 'OutlookPOSH Module' {
             # SearchOps (4)
             'Find-OutlookItem', 'Find-OutlookMailBySubject',
             'Find-OutlookMailBySender', 'Find-OutlookMailByDate',
-            # ExportOps (4)
+            # ExportOps (5)
             'Export-OutlookItem', 'Export-OutlookCalendar',
             'Export-OutlookContacts', 'Export-OutlookFolderItems',
+            'Export-OutlookHighConfidenceActionItems',
             # RuleOps (5)
             'Get-OutlookRule', 'New-OutlookRule', 'Remove-OutlookRule',
             'Set-OutlookRuleEnabled', 'Invoke-OutlookRules',

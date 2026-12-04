@@ -1,4 +1,4 @@
-# ── Account Operations ───────────────────────────────────────────────────────
+﻿# ── Account Operations ───────────────────────────────────────────────────────
 
 function Get-OutlookAccount {
     <#

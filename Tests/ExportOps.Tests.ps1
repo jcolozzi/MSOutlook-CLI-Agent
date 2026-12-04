@@ -100,3 +100,23 @@ Describe 'Export-OutlookFolderItems' {
         $attr.SupportsShouldProcess | Should -BeTrue
     }
 }
+
+# ── Export-OutlookHighConfidenceActionItems ─────────────────────────────────
+
+Describe 'Export-OutlookHighConfidenceActionItems' {
+    BeforeAll { $cmd = Get-Command Export-OutlookHighConfidenceActionItems }
+
+    It 'is exported' { $cmd | Should -Not -BeNullOrEmpty }
+    It 'has CmdletBinding' { $cmd.CmdletBinding | Should -BeTrue }
+    It 'has -Start parameter' { $cmd.Parameters.Keys | Should -Contain 'Start' }
+    It 'has -End parameter' { $cmd.Parameters.Keys | Should -Contain 'End' }
+    It 'has -DestinationPath parameter' { $cmd.Parameters.Keys | Should -Contain 'DestinationPath' }
+    It 'has -MaxItems parameter' { $cmd.Parameters.Keys | Should -Contain 'MaxItems' }
+    It 'has -IncludeSentCommitments parameter' { $cmd.Parameters.Keys | Should -Contain 'IncludeSentCommitments' }
+    It 'has -AsJson parameter' { $cmd.Parameters.Keys | Should -Contain 'AsJson' }
+
+    It 'supports ShouldProcess' {
+        $attr = $cmd.ScriptBlock.Attributes | Where-Object { $_ -is [System.Management.Automation.CmdletBindingAttribute] }
+        $attr.SupportsShouldProcess | Should -BeTrue
+    }
+}

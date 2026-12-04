@@ -1,0 +1,24 @@
+# Outlook mail, calendar, contact, attachment, and data exports (protect against accidental PHI commits)
+*.msg
+*.eml
+*.ics
+*.vcf
+*.pst
+*.ost
+*.csv
+*.pdf
+*.xlsx
+*.docx
+
+# Local logs, tasks, and scratch files
+logs/
+tasks/
+*.ps1xml.bak
+RUBBER_DUCK.md
+todo.md
+
+# OS & editor junk
+Thumbs.db
+.DS_Store
+.vscode/*
+!.vscode/settings.json

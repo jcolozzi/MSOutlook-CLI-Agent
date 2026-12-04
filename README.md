@@ -5,7 +5,7 @@
 ![Platform: Windows](https://img.shields.io/badge/platform-Windows-blue?logo=windows)
 ![PowerShell: 5.1+](https://img.shields.io/badge/PowerShell-5.1%2B-blue?logo=powershell)
 ![VS Code](https://img.shields.io/badge/VS%20Code-GitHub%20Copilot%20Chat-blueviolet?logo=visual-studio-code)
-![Functions: 81](https://img.shields.io/badge/functions-81-brightgreen)
+![Functions: 82](https://img.shields.io/badge/functions-82-brightgreen)
 ![Module Version](https://img.shields.io/badge/version-1.0.0-orange)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -18,7 +18,7 @@ You:   "Send an email to user@domain.com with subject 'Hello' and search my inbo
 Agent: → Send-OutlookMail → Find-OutlookMailBySubject → confirms success
 ```
 
-The **OutlookPOSH** module (included) provides **81 public functions** across 13 categories covering mail, calendar, contacts, tasks, attachments, categories, search, export, rules, accounts, folders, and metadata.
+The **OutlookPOSH** module (included) provides **82 public functions** across 13 categories covering mail, calendar, contacts, tasks, attachments, categories, search, export, rules, accounts, folders, and metadata.
 
 > **Note:** Unlike the file-based agents (Access, Word, Excel, PowerPoint), Outlook is session-based. There is no "open file" step — the module connects to the running Outlook instance and never calls `.Quit()`.
 
@@ -166,7 +166,7 @@ Invoke-Pester .\Tests\ -Output Detailed
 ## Function reference
 
 <details>
-<summary><strong>View all 81 public functions</strong></summary>
+<summary><strong>View all 82 public functions</strong></summary>
 
 | Category | Functions |
 |---|---|
@@ -180,7 +180,7 @@ Invoke-Pester .\Tests\ -Output Detailed
 | **Attachment** | `Get-OutlookAttachment`, `Save-OutlookAttachment`, `Save-OutlookAllAttachments`, `Add-OutlookAttachment`, `Remove-OutlookAttachment` |
 | **Category** | `Get-OutlookCategory`, `New-OutlookCategory`, `Remove-OutlookCategory`, `Set-OutlookItemCategory`, `Get-OutlookCategoryColor` |
 | **Search** | `Find-OutlookItem`, `Find-OutlookMailBySubject`, `Find-OutlookMailBySender`, `Find-OutlookMailByDate` |
-| **Export** | `Export-OutlookItem`, `Export-OutlookCalendar`, `Export-OutlookContacts`, `Export-OutlookFolderItems` |
+| **Export** | `Export-OutlookItem`, `Export-OutlookCalendar`, `Export-OutlookContacts`, `Export-OutlookFolderItems`, `Export-OutlookHighConfidenceActionItems` |
 | **Rule** | `Get-OutlookRule`, `New-OutlookRule`, `Remove-OutlookRule`, `Set-OutlookRuleEnabled`, `Invoke-OutlookRules` |
 | **Metadata** | `Get-OutlookItemProperty`, `Set-OutlookItemUserProperty`, `Get-OutlookConversation`, `Get-OutlookMessageHeader` |
 

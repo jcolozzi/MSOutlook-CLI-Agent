@@ -1,4 +1,4 @@
-# ── Application Operations ───────────────────────────────────────────────────
+﻿# ── Application Operations ───────────────────────────────────────────────────
 
 function Get-OutlookApplicationInfo {
     <#

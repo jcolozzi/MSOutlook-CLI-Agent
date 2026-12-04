@@ -1,4 +1,4 @@
-# ── Metadata Operations ──────────────────────────────────────────────────────
+﻿# ── Metadata Operations ──────────────────────────────────────────────────────
 
 function Get-OutlookItemProperty {
     <#

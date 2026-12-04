@@ -1,4 +1,4 @@
-# ── Mail Operations ──────────────────────────────────────────────────────────
+﻿# ── Mail Operations ──────────────────────────────────────────────────────────
 
 function Get-OutlookMail {
     <#
@@ -247,7 +247,7 @@ function Send-OutlookMail {
     .EXAMPLE
         Send-OutlookMail -Subject 'Report' -Body 'See attached.' -To 'boss@example.com'
     #>
-    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
+    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'High')]
     param(
         [string]$Subject,
         [string]$Body,
@@ -311,7 +311,7 @@ function Send-OutlookMailDraft {
     .EXAMPLE
         Send-OutlookMailDraft -EntryID '000000...'
     #>
-    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
+    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'High')]
     param(
         [string]$EntryID,
         [switch]$AsJson

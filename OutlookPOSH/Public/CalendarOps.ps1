@@ -1,4 +1,4 @@
-# ── Calendar Operations ──────────────────────────────────────────────────────
+﻿# ── Calendar Operations ──────────────────────────────────────────────────────
 
 function Get-OutlookAppointment {
     <#
@@ -432,7 +432,7 @@ function Send-OutlookMeetingResponse {
     .EXAMPLE
         Send-OutlookMeetingResponse -EntryID '000000...' -Response 'accept'
     #>
-    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
+    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'High')]
     param(
         [string]$EntryID,
 

@@ -1,4 +1,4 @@
-# ── Category Operations ──────────────────────────────────────────────────────
+﻿# ── Category Operations ──────────────────────────────────────────────────────
 
 function Get-OutlookCategory {
     <#

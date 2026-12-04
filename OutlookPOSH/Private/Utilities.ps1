@@ -1,4 +1,4 @@
-# ── Private Utility Functions ────────────────────────────────────────────────
+﻿# ── Private Utility Functions ────────────────────────────────────────────────
 
 function ConvertTo-OutlookSafeValue {
     <#

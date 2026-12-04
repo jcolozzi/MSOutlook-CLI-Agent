@@ -1,4 +1,4 @@
-@{
+﻿@{
     RootModule        = 'OutlookPOSH.psm1'
     ModuleVersion     = '1.0.0'
     GUID              = 'b7e3c9a1-4f2d-4e8b-9a16-d5c7f0e2b834'
@@ -97,11 +97,12 @@
         'Find-OutlookMailBySender'
         'Find-OutlookMailByDate'
 
-        # ── ExportOps (4) ──
+        # ── ExportOps (5) ──
         'Export-OutlookItem'
         'Export-OutlookCalendar'
         'Export-OutlookContacts'
         'Export-OutlookFolderItems'
+        'Export-OutlookHighConfidenceActionItems'
 
         # ── RuleOps (5) ──
         'Get-OutlookRule'

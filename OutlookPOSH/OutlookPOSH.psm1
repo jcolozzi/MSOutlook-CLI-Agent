@@ -1,9 +1,9 @@
-<#
+﻿<#
 .SYNOPSIS
     OutlookPOSH – PowerShell COM automation for Microsoft Outlook.
 
 .DESCRIPTION
-    Provides 81 cmdlet-style functions to drive Outlook via its COM object model.
+    Provides 82 cmdlet-style functions to drive Outlook via its COM object model.
     Covers mail, calendar, contacts, tasks, attachments, categories, search,
     export, rules, and metadata operations.
 

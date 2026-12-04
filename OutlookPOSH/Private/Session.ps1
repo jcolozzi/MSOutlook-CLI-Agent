@@ -1,4 +1,4 @@
-# ── Private Session Management ───────────────────────────────────────────────
+﻿# ── Private Session Management ───────────────────────────────────────────────
 
 function Test-OutlookAlive {
     <#
